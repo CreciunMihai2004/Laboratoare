@@ -1,0 +1,69 @@
+/* Schema mov: #6C3483 #F4ECF7 #C39BD3 #4A235A */
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1a1a1a;
+}
+
+#antet {
+    color: white;
+    background-color: #6C3483;
+    padding: 16px;
+    text-align: center;
+}
+
+nav {
+    background-color: #F4ECF7;
+    padding: 8px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav a {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 6px;
+    background-color: #4A235A;
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: #6C3483;
+    color: white;
+}
+
+nav a.activ {
+    background-color: #C39BD3;
+    color: #4A235A;
+    font-weight: bold;
+}
+
+#main {
+    background-color: #C39BD3;
+    padding: 24px;
+    min-height: 400px;
+}
+
+footer {
+    background-color: #4A235A;
+    color: white;
+    padding: 12px;
+    text-align: center;
+}
+
+/* Imagini: chenar de 10px in culoarea 2 */
+
+/* Imaginea animata: 30% din latime, 3 pasi */
+
+/* Tabele: 70% din latime, aliniate la stanga */

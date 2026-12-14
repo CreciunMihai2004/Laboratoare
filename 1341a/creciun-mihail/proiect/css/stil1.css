@@ -1,0 +1,68 @@
+/* Schema portocaliu: #E67E22 #FDF2E9 #F5CBA7 #873600 */
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #1a1a1a;
+}
+
+#antet {
+    background-color: #E67E22;
+    padding: 16px;
+    text-align: center;
+}
+
+nav {
+    background-color: #FDF2E9;
+    padding: 8px;
+}
+
+nav ul {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    text-align: center;
+}
+
+nav li {
+    display: inline-block;
+}
+
+nav a {
+    display: inline-block;
+    padding: 10px 20px;
+    border-radius: 6px;
+    background-color: #873600;
+    color: white;
+    text-decoration: none;
+}
+
+nav a:hover {
+    background-color: #E67E22;
+    color: #1a1a1a;
+}
+
+nav a.activ {
+    background-color: #F5CBA7;
+    color: #873600;
+    font-weight: bold;
+}
+
+#main {
+    background-color: #F5CBA7;
+    padding: 24px;
+    min-height: 400px;
+}
+
+footer {
+    background-color: #873600;
+    color: white;
+    padding: 12px;
+    text-align: center;
+}
+
+/* Imagini: chenar de 5px in culoarea 2 */
+
+/* Imaginea animata: 30% din latime, 3 pasi */
+
+/* Tabele: 70% din latime, aliniate la stanga */
