@@ -1,0 +1,76 @@
+/* Fundalul și fontul paginii */
+body {
+  background-color: #fdf5ec;
+  color: #222;
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 18px;
+  margin: 0;
+  padding: 24px 36px;
+}
+
+h1 {
+  color: #4b0082;
+  font-size: 48px;
+  margin: 12px 0 28px;
+}
+
+table {
+  border-collapse: collapse;
+  margin-top: 20px;
+}
+
+th, td {
+  border: 1px solid #c9a96e;
+  padding: 12px 22px;
+  text-align: left;
+}
+
+/* Antetul tabelului */
+th {
+  background-color: #4b0082;
+  color: white;
+}
+
+/* Rânduri alternante ("zebra"); antetul este primul rând,
+   deci primul rând de date este al doilea și primește culoarea */
+tr:nth-child(even) {
+  background-color: #f0e4d0;
+}
+
+input {
+  font-size: 16px;
+  padding: 4px 6px;
+  border: 1px solid #999;
+  border-radius: 2px;
+}
+
+button {
+  background-color: #f5deb3;
+  border: 1px solid #c9a96e;
+  border-radius: 6px;
+  color: #222;
+  cursor: pointer;
+  font-size: 16px;
+  padding: 6px 14px;
+}
+
+button:hover {
+  background-color: #4b0082;
+  border-color: #4b0082;
+  color: white;
+}
+
+/* Mesajul de stare de lângă butonul „Reîncarcă” */
+#stare {
+  margin-left: 6px;
+}
+
+#eroare {
+  color: #b00020;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+#eroare:empty {
+  display: none;
+}
