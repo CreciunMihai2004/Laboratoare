@@ -62,8 +62,45 @@ footer {
     text-align: center;
 }
 
-/* Imagini: chenar de 10px in culoarea 2 */
+img {
+    border: 10px solid #F4ECF7;
+    box-sizing: border-box;
+    max-width: 100%;
+}
 
-/* Imaginea animata: 30% din latime, 3 pasi */
+img.animata {
+    display: block;
+    position: relative;
+    width: 30%;
+    animation: oscilare 6s steps(3, end) infinite;
+}
 
-/* Tabele: 70% din latime, aliniate la stanga */
+@keyframes oscilare {
+    0%   { left: 0; }
+    50%  { left: 70%; }
+    100% { left: 0; }
+}
+
+table {
+    width: 70%;
+    margin-right: auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid #4A235A;
+    padding: 8px;
+}
+
+th {
+    background-color: #6C3483;
+    color: white;
+}
+
+tbody tr:nth-child(odd) {
+    background-color: #F4ECF7;
+}
+
+tbody tr:nth-child(even) {
+    background-color: white;
+}
