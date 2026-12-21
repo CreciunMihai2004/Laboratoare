@@ -23,11 +23,51 @@
 
     <div id="main">
         <div id="autentificare">
-
+            <h2>Autentificare</h2>
+            <form id="formAuth">
+                <label for="nume">Nume:</label>
+                <input type="text" id="nume">
+                <label for="parola">Parolă:</label>
+                <input type="password" id="parola">
+                <button type="button" id="butonInregistrare">Înregistrare</button>
+                <button type="button" id="butonAutentificare">Autentificare</button>
+            </form>
+            <p id="mesajAuth"></p>
         </div>
 
         <div id="gestiune" style="display: none">
+            <h2>Topul meu de curse memorabile</h2>
+            <form id="formCursa">
+                <label for="titlu">Cursa:</label>
+                <input type="text" id="titlu">
+                <label for="castigator">Câștigător:</label>
+                <input type="text" id="castigator">
+                <label for="an">An:</label>
+                <input type="text" id="an">
+                <label for="categorie">Categorie:</label>
+                <input type="text" id="categorie">
+                <label for="nota">Notă (1–10):</label>
+                <input type="text" id="nota">
+                <button type="submit" id="butonSalveaza">Adaugă</button>
+                <button type="button" id="butonAnuleaza">Anulează</button>
+            </form>
+            <ul id="erori"></ul>
 
+            <button type="button" id="butonReincarca">Reîncarcă de pe server</button>
+
+            <table id="tabelCurse">
+                <thead>
+                    <tr>
+                        <th>Cursa</th>
+                        <th>Câștigător</th>
+                        <th>An</th>
+                        <th>Categorie</th>
+                        <th>Notă</th>
+                        <th>Acțiuni</th>
+                    </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
         </div>
     </div>
 

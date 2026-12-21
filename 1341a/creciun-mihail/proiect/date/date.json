@@ -1,10 +1,10 @@
 [
     { "titlu": "Brazillian Grand Prix", "castigator": "Felipe Massa (Ferrari)", "an": "2008", "categorie": "Formula 1", "nota": 10 },
     { "titlu": "Abu Dhabi Grand Prix", "castigator": "Max Verstappen (Red Bull)", "an": "2021", "categorie": "Formula 1", "nota": 10 },
-    { "titlu": "Dutch Grand Prix", "castigator": "Niki Lauda (Ferrari)", "an": "1985", "categorie": "Formula 1", "nota": 9 },
+    { "titlu": "Dutch Grand Prix", "castigator": "Niki Lauda (McLaren)", "an": "1985", "categorie": "Formula 1", "nota": 9 },
     { "titlu": "European Grand Prix", "castigator": "Ayrton Senna (McLaren)", "an": "1993", "categorie": "Formula 1", "nota": 9 },
     { "titlu": "German Grand Prix", "castigator": "Juan Manuel Fangio (Maserati)", "an": "1957", "categorie": "Formula 1", "nota": 9 },
     { "titlu": "24 Hours of Le Mans", "castigator": "Porsche 919 Hybrid (Porsche)", "an": "2016", "categorie": "Endurance", "nota": 8 },
-    { "titlu": "United States Grand Prix", "castigator": "Valentino Rossi (Yamaha)  ", "an": "2008", "categorie": "MotoGP", "nota": 9 },
+    { "titlu": "United States Grand Prix", "castigator": "Valentino Rossi (Yamaha) ", "an": "2008", "categorie": "MotoGP", "nota": 9 },
     { "titlu": "Monte Carlo Rally", "castigator": "Sébastien Ogier (Ford)", "an": "2018", "categorie": "WRC", "nota": 7 }
 ]
